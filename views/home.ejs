@@ -1,0 +1,27 @@
+<%- include("partials/header", { pageTitle: "Bienvenue"}) %>
+
+  <main class="container">
+    <section class="hero">
+      <hgroup>
+        <h1>Bienvenue à la Ghibliothèque</h1>
+        <h2>Découvrez l'univers magique des films du Studio Ghibli</h2>
+      </hgroup>
+      <p>Le Studio Ghibli est un studio d'animation japonais fondé en 1985 par Hayao Miyazaki, Isao Takahata et Toshio
+        Suzuki. Connu pour ses films d'animation de haute qualité, ses histoires captivantes et ses personnages
+        mémorables, le Studio Ghibli a produit certains des films d'animation les plus acclamés au monde.</p>
+    </section>
+
+    <section>
+      <h2>Films à découvrir</h2>
+      <div class="grid">
+        <%- include("partials/movie_article.ejs", { movieList }) %>
+      </div>
+      
+      <div class="text-center" style="margin-top: 2rem;">
+        <a href="/movies" role="button" class="secondary">Voir tous les films</a>
+      </div>
+    </section>
+
+  </main>
+
+<%- include("partials/footer") %>

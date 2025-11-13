@@ -1,0 +1,17 @@
+<%- include("partials/header", { pageTitle: "Tous les films"}) %>
+
+  <main class="container">
+    <section>
+      <hgroup>
+        <h1>Tous les films</h1>
+        <h2>Explorez la collection complète des films du Studio Ghibli</h2>
+      </hgroup>
+
+      <div>
+        <%- include("partials/movie_article.ejs", { movieList }) %>
+      </div>
+    </section>
+
+  </main>
+
+<%- include("partials/footer") %>

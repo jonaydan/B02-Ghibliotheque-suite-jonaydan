@@ -1,0 +1,23 @@
+{
+  "name": "b02-ghibliotheque-jc-oclock",
+  "version": "1.0.0",
+  "description": "Le studio Ghibli a produit des films d'animation extraordinaires, mais nous n'avons pas encore de site pour les mettre en valeur !",
+  "scripts": {
+    "dev": "nodemon index.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/O-clock-Falun/B02-Ghibliotheque-jc-oclock.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/O-clock-Falun/B02-Ghibliotheque-jc-oclock/issues"
+  },
+  "homepage": "https://github.com/O-clock-Falun/B02-Ghibliotheque-jc-oclock#readme",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}

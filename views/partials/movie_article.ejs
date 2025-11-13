@@ -1,0 +1,19 @@
+<% movieList.forEach(movie => { %>
+  <!-- DEBUT FILM 1 -->
+  <article>
+    <img src="<%= movie.banner_src %>" alt="<%= movie.title %>">
+    <hgroup>
+      <h3>
+        <%= movie.title %>
+      </h3>
+      <h4>
+        <%= movie.original_title %> (<%= movie.release_date %>)
+      </h4>
+    </hgroup>
+    <p>
+      <%= movie.description %>
+    </p>
+    <a href="/movies/<%= movie.id %>" role="button">Voir la suite</a>
+  </article>
+  <!-- FIN FILM 1 -->
+  <% }); %>
